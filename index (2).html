@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emachine Games — small arcade games from Nigeria</title>
+<meta name="description" content="Emachine Games is a one-person studio in Nigeria making small, polished arcade games for Android.">
+<style>
+  :root {
+    --asphalt: #15171c;
+    --road: #1e2128;
+    --line: #353a46;
+    --chalk: #eceae4;
+    --muted: #a3a8b5;
+    --glow: #8f5cf0;
+    color-scheme: dark;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--asphalt); color: var(--chalk);
+    font-family: "Avenir Next", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 18px; line-height: 1.6;
+  }
+  a { color: var(--chalk); text-decoration-color: var(--glow); text-underline-offset: 3px; }
+  a:hover { color: #fff; }
+  a:focus-visible { outline: 3px solid var(--glow); outline-offset: 3px; border-radius: 2px; }
+
+  header, main, footer { max-width: 880px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+
+  .hero { position: relative; padding-top: 72px; padding-bottom: 24px; }
+  .hero h1 {
+    font-size: clamp(2.6rem, 9vw, 5.2rem); line-height: 1; margin: 0 0 20px;
+    font-weight: 800; letter-spacing: -0.035em;
+  }
+  .hero p { max-width: 34em; margin: 0; color: var(--muted); font-size: 1.1rem; }
+  .skid { display: block; width: 100%; height: auto; margin-top: 36px; }
+  .skid path { fill: none; stroke: var(--glow); stroke-width: 7; stroke-linecap: round; }
+  .skid .twin { stroke: var(--line); stroke-width: 7; }
+  .skid path { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.8s ease-out 0.2s forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .skid path { animation: none; stroke-dashoffset: 0; }
+    html { scroll-behavior: auto; }
+  }
+
+  section { padding: 48px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 1.5rem; margin: 0 0 16px; letter-spacing: -0.01em; }
+  section p { max-width: 36em; margin: 0 0 14px; }
+
+  .game {
+    background: var(--road); border: 1px solid var(--line); border-radius: 10px;
+    padding: 24px; max-width: 36em;
+  }
+  .game h3 { margin: 0 0 6px; font-size: 1.25rem; }
+  .game p { color: var(--muted); margin: 0 0 14px; }
+  .game ul { margin: 0; padding-left: 20px; color: var(--muted); }
+  .game li { margin: 4px 0; }
+
+  footer { padding-top: 24px; padding-bottom: 64px; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--line); }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="hero">
+  <h1>Emachine Games</h1>
+  <p>Small, polished arcade games for Android, made by one developer in Nigeria.</p>
+  <svg class="skid" viewBox="0 0 800 120" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <path class="twin" pathLength="1" d="M0 96 C 180 96, 260 92, 380 70 S 600 14, 800 24"/>
+    <path pathLength="1" d="M0 110 C 180 110, 270 108, 390 88 S 610 32, 800 42"/>
+  </svg>
+</header>
+
+<main>
+  <section id="games">
+    <h2>Games</h2>
+    <div class="game">
+      <h3>Hollow Drift</h3>
+      <p>A top-down drifting arcade racer. Hold the slide, find the line, and chase a better time.</p>
+      <ul>
+        <li>Classic and Endless modes</li>
+        <li>Replayable tracks with local best times</li>
+        <li>Unlock new car colors with Glow Points</li>
+      </ul>
+      <p style="margin-top:14px">Available on Google Play.</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>Emachine Games is a one-person studio run by Eri Abiodun, a developer based in Nigeria. It began the way many studios do: with a laptop, a game engine, and the urge to build something that feels good to play.</p>
+    <p>The aim is simple. Make games that start fast, run well on everyday phones, and respect the people playing them.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Questions, bug reports, or a hello: <a href="mailto:rcabiodun@gmail.com">rcabiodun@gmail.com</a></p>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Emachine Games · <a href="https://rcabiodun.github.io/hollow-drift-privacy/">Hollow Drift privacy policy</a></p>
+</footer>
+</body>
+</html>
